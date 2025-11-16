@@ -1,0 +1,763 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>بناء - منصة خدمات البناء والترميم</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- شريط التنقل -->
+    <header id="header">
+        <div class="container">
+            <nav>
+                <a href="#" class="logo">
+                    <i class="fas fa-hard-hat"></i>
+                    HandBuild
+                </a>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#home">الرئيسية</a></li>
+                    <li><a href="#services">الخدمات</a></li>
+                    <li><a href="#how-it-works">كيفية العمل</a></li>
+                    <li><a href="#projects">المشاريع</a></li>
+                    <li><a href="#testimonials">آراء العملاء</a></li>
+                    <li><a href="about.html">حولنا </a></li>
+                </ul>
+                <div class="auth-buttons" id="authButtons">
+                    <a href="#" class="btn" id="loginBtn">تسجيل الدخول</a>
+                    <a href="#" class="btn btn-secondary" id="registerBtn">إنشاء حساب</a>
+                </div>
+                <div class="user-menu" id="userMenu" style="display: none;">
+                    <div class="user-avatar" id="userAvatar">م</div>
+                    <span id="userName">محمد</span>
+                    <a href="#" class="btn" id="dashboardBtn">لوحة التحكم</a>
+                    <a href="#" class="btn btn-secondary" id="logoutBtn">تسجيل الخروج</a>
+                </div>
+                <div class="menu-toggle" id="menuToggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- المحتوى الرئيسي -->
+    <main id="mainContent">
+        <!-- قسم الهيرو -->
+        <section class="hero" id="home">
+            <div class="container">
+                <div class="hero-content">
+                    <h1> HandBuild - ربط أصحاب الخبرة بأصحاب الحاجة</h1>
+                    <p>منصة إلكترونية تربط بين مقدمي خدمات البناء والترميم والعملاء الذين يحتاجون هذه الخدمات. نوفر لك الحل الأمثل لجميع أعمال البناء والترميم بجودة عالية وأسعار مناسبة.</p>
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn" id="findServiceBtn">أبحث عن خدمة</a>
+                        <a href="#" class="btn btn-secondary" id="provideServiceBtn">أقدم خدمة</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- قسم الخدمات -->
+        <section class="services" id="services">
+            <div class="container">
+                <h2 class="section-title">خدماتنا</h2>
+                <div class="services-grid">
+                    <div class="service-card fade-in">
+                        <div class="service-icon">
+                            <i class="fas fa-building"></i>
+                        </div>
+                        <h3>البناء والتشييد</h3>
+                        <p>مقاولون متخصصون في أعمال البناء والتشييد بجميع مراحله</p>
+                    </div>
+                    <div class="service-card fade-in">
+                        <div class="service-icon">
+                            <i class="fas fa-tools"></i>
+                        </div>
+                        <h3>الترميم والتجديد</h3>
+                        <p>خدمات ترميم المنازل والمباني وتجديدها بأحدث التقنيات</p>
+                    </div>
+                    <div class="service-card fade-in">
+                        <div class="service-icon">
+                            <i class="fas fa-wrench"></i>
+                        </div>
+                        <h3>السباكة والكهرباء</h3>
+                        <p>فنيون متخصصون في أعمال السباكة والكهرباء المنزلية</p>
+                    </div>
+                    <div class="service-card fade-in">
+                        <div class="service-icon">
+                            <i class="fas fa-paint-roller"></i>
+                        </div>
+                        <h3>الدهان والديكور</h3>
+                        <p>متخصصون في أعمال الدهان والديكور الداخلي والخارجي</p>
+                    </div>
+                    <div class="service-card fade-in">
+                        <div class="service-icon">
+                            <i class="fas fa-th"></i>
+                        </div>
+                        <h3>البلاط والسيراميك</h3>
+                        <p>فنيون متخصصون في تركيب البلاط والسيراميك باحترافية</p>
+                    </div>
+                    <div class="service-card fade-in">
+                        <div class="service-icon">
+                            <i class="fas fa-home"></i>
+                        </div>
+                        <h3>الصيانة المنزلية</h3>
+                        <p>خدمات الصيانة الشاملة للمنازل والمباني بأسعار مناسبة</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- قسم كيفية العمل -->
+        <section class="how-it-works" id="how-it-works">
+            <div class="container">
+                <h2 class="section-title">كيف تعمل المنصة</h2>
+                <div class="steps">
+                    <div class="step fade-in">
+                        <div class="step-number">1</div>
+                        <h3>اختر الخدمة</h3>
+                        <p>اختر الخدمة التي تحتاجها من قائمة خدماتنا المتعددة</p>
+                    </div>
+                    <div class="step fade-in">
+                        <div class="step-number">2</div>
+                        <h3>قدم طلبك</h3>
+                        <p>املأ نموذج الطلب وصف احتياجاتك بدقة</p>
+                    </div>
+                    <div class="step fade-in">
+                        <div class="step-number">3</div>
+                        <h3>احصل على عروض</h3>
+                        <p>ستتلقى عروض أسعار من مقدمي الخدمات المناسبين</p>
+                    </div>
+                    <div class="step fade-in">
+                        <div class="step-number">4</div>
+                        <h3>اختر المناسب</h3>
+                        <p>اختر مقدم الخدمة المناسب بناءً على السعر والتقييمات</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- قسم المشاريع -->
+        <section class="projects-section" id="projects">
+            <div class="container">
+                <div class="projects-header">
+                    <h2 class="section-title" style="margin-bottom: 0;">المشاريع المتاحة</h2>
+                    <button class="btn" id="addProjectBtn" style="display: none;">إضافة مشروع جديد</button>
+                </div>
+                
+                <!-- نظام البحث والتصفية -->
+                <div class="search-filter-container">
+                    <div class="search-box">
+                        <input type="text" id="projectSearch" placeholder="ابحث في المشاريع...">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    
+                    <select class="filter-select" id="categoryFilter">
+                        <option value="">جميع التصنيفات</option>
+                        <option value="بناء وتشييد">بناء وتشييد</option>
+                        <option value="ترميم وتجديد">ترميم وتجديد</option>
+                        <option value="سباكة وكهرباء">سباكة وكهرباء</option>
+                        <option value="دهان وديكور">دهان وديكور</option>
+                        <option value="بلاط وسيراميك">بلاط وسيراميك</option>
+                        <option value="صيانة منزلية">صيانة منزلية</option>
+                    </select>
+                    
+                    <select class="filter-select" id="locationFilter">
+                        <option value="">جميع الولايات</option>
+<option value="أدرار">أدرار</option>
+<option value="الشلف">الشلف</option>
+<option value="الأغواط">الأغواط</option>
+<option value="أم البواقي">أم البواقي</option>
+<option value="باتنة">باتنة</option>
+<option value="بجاية">بجاية</option>
+<option value="بسكرة">بسكرة</option>
+<option value="بشار">بشار</option>
+<option value="البليدة">البليدة</option>
+<option value="البويرة">البويرة</option>
+<option value="تمنراست">تمنراست</option>
+<option value="تبسة">تبسة</option>
+<option value="تلمسان">تلمسان</option>
+<option value="تيارت">تيارت</option>
+<option value="تيزي وزو">تيزي وزو</option>
+<option value="الجزائر">الجزائر</option>
+<option value="الجلفة">الجلفة</option>
+<option value="جيجل">جيجل</option>
+<option value="سطيف">سطيف</option>
+<option value="سعيدة">سعيدة</option>
+<option value="سكيكدة">سكيكدة</option>
+<option value="سيدي بلعباس">سيدي بلعباس</option>
+<option value="عنابة">عنابة</option>
+<option value="قالمة">قالمة</option>
+<option value="قسنطينة">قسنطينة</option>
+<option value="المدية">المدية</option>
+<option value="مستغانم">مستغانم</option>
+<option value="المسيلة">المسيلة</option>
+<option value="معسكر">معسكر</option>
+<option value="ورقلة">ورقلة</option>
+<option value="وهران">وهران</option>
+<option value="البيض">البيض</option>
+<option value="إليزي">إليزي</option>
+<option value="برج بوعريريج">برج بوعريريج</option>
+<option value="بومرداس">بومرداس</option>
+<option value="الطارف">الطارف</option>
+<option value="تيسمسيلت">تيسمسيلت</option>
+<option value="الوادي">الوادي</option>
+<option value="خنشلة">خنشلة</option>
+<option value="سوق أهراس">سوق أهراس</option>
+<option value="تيبازة">تيبازة</option>
+<option value="ميلة">ميلة</option>
+<option value="عين الدفلى">عين الدفلى</option>
+<option value="النعامة">النعامة</option>
+<option value="عين تموشنت">عين تموشنت</option>
+<option value="غرداية">غرداية</option>
+<option value="غليزان">غليزان</option>
+
+<!-- الولايات الجديدة -->
+<option value="تيميمون">تيميمون</option>
+<option value="برج باجي مختار">برج باجي مختار</option>
+<option value="أولاد جلال">أولاد جلال</option>
+<option value="بني عباس">بني عباس</option>
+<option value="إن صالح">إن صالح</option>
+<option value="إن قزام">إن قزام</option>
+<option value="توقرت">توقرت</option>
+<option value="جانت">جانت</option>
+<option value="المغير">المغير</option>
+<option value="المنيعة">المنيعة</option>
+                    </select>
+                    
+                    <div class="budget-filter">
+                        <input type="number" id="minBudget" placeholder="أقل سعر">
+                        <span>إلى</span>
+                        <input type="number" id="maxBudget" placeholder="أعلى سعر">
+                    </div>
+                    
+                    <button class="btn" id="applyFilters">تطبيق الفلترة</button>
+                    <button class="btn btn-secondary" id="resetFilters">إعادة تعيين</button>
+                </div>
+                
+                <div class="projects-grid" id="projectsGrid">
+                    <!-- سيتم ملؤها بالجافاسكريبت -->
+                </div>
+            </div>
+        </section>
+
+        <!-- قسم التسجيل -->
+        <section class="registration" id="registration">
+            <div class="container">
+                <h2 class="section-title">انضم إلى منصتنا</h2>
+                <div class="registration-options">
+                    <div class="registration-card fade-in">
+                        <h3>أنا عميل</h3>
+                        <p>ابحث عن أفضل مقدمي خدمات البناء والترميم في ولايتك، واحصل على عروض أسعار تناسب ميزانيتك.</p>
+                        <a href="#" class="btn register-client-btn">سجل كعميل</a>
+                    </div>
+                    <div class="registration-card fade-in">
+                        <h3>أنا مقدم خدمة</h3>
+                        <p>انضم إلى منصتنا لعرض خدماتك، واربط مع العملاء المحتملين، ونمِ عملك.</p>
+                        <a href="#" class="btn btn-secondary register-provider-btn">سجل كمقدم خدمة</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- قسم التقييمات -->
+        <section class="testimonials" id="testimonials">
+            <div class="container">
+                <h2 class="section-title">آراء عملائنا</h2>
+                <div class="testimonials-grid">
+                    <div class="testimonial-card fade-in">
+                        <p class="testimonial-text">"لقد وجدت أفضل مقاول لبناء منزلي عبر المنصة، كانت الخدمة ممتازة والسعر معقول."</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">أ</div>
+                            <div class="author-info">
+                                <h4> رضوان محمد</h4>
+                                <p>عميل - الجزائر</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card fade-in">
+                        <p class="testimonial-text">"بفضل المنصة، زادت قاعدة عملائي بشكل ملحوظ وأصبح لدي مصدر دخل مستقر."</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">م</div>
+                            <div class="author-info">
+                                <h4> عبد القادر رؤوف</h4>
+                                <p>  عميل - تيارت </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card fade-in">
+                        <p class="testimonial-text">"سهولة الاستخدام والثقة في مقدمي الخدمة جعلت تجربتي مع المنصة رائعة."</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">ف</div>
+                            <div class="author-info">
+                                <h4> احمد كريم</h4>
+                                <p>عميل - قسنطينة</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- لوحة المستخدم -->
+    <section class="user-dashboard" id="userDashboard" style="display: none;">
+        <div class="container">
+            <div class="dashboard-header">
+                <h2>مرحباً، <span id="dashboardUserName">محمد</span></h2>
+                <p>هذه هي لوحة التحكم الخاصة بك</p>
+                <button class="btn btn-secondary" id="backToMainBtn">العودة للرئيسية</button>
+            </div>
+            
+            <div class="dashboard-cards">
+                <div class="dashboard-card">
+                    <h3>طلبات الخدمة</h3>
+                    <div class="number" id="serviceRequests">0</div>
+                </div>
+                <div class="dashboard-card">
+                    <h3>المشاريع النشطة</h3>
+                    <div class="number" id="activeProjects">0</div>
+                </div>
+                <div class="dashboard-card">
+                    <h3>المشاريع المكتملة</h3>
+                    <div class="number" id="completedProjects">0</div>
+                </div>
+                <div class="dashboard-card">
+                    <h3>التقييم</h3>
+                    <div class="number" id="userRating">0</div>
+                </div>
+            </div>
+            
+            <div class="dashboard-nav">
+                <button class="nav-btn active" data-tab="projects-tab">مشاريعي</button>
+                <button class="nav-btn" data-tab="requests-tab">طلباتي</button>
+                <button class="nav-btn" data-tab="profile-tab">الملف الشخصي</button>
+            </div>
+            
+            <div class="dashboard-content active" id="projects-tab">
+                <div class="projects-header">
+                    <h3>مشاريعي</h3>
+                    <button class="btn" id="dashboardAddProjectBtn">إضافة مشروع جديد</button>
+                </div>
+                <div class="projects-grid" id="userProjectsGrid">
+                    <!-- سيتم ملؤها بالجافاسكريبت -->
+                </div>
+            </div>
+            
+            <div class="dashboard-content" id="requests-tab">
+                <div class="projects-header">
+                    <h3>طلباتي</h3>
+                </div>
+                <div class="requests-container" id="requestsContainer">
+
+                </div>
+            </div>
+            
+            <div class="dashboard-content" id="profile-tab">
+                <div class="registration-card" style="width: 100%; max-width: 600px; margin: 0 auto;">
+                              <h3>الملف الشخصي</h3>
+                    <div class="form-group">
+                        <label for="profileName">الاسم الكامل</label>
+                        <input type="text" id="profileName" class="form-control" value="">
+                    </div>
+                    <div class="form-group">
+                        <label for="profileEmail">البريد الإلكتروني</label>
+                        <input type="email" id="profileEmail" class="form-control" value="">
+                    </div>
+                    <div class="form-group">
+                        <label for="profilePhone">رقم الهاتف</label>
+                        <input type="tel" id="profilePhone" class="form-control" value="">
+                    </div>
+                    <div class="form-group">
+                        <label for="profileLocation">الولاية</label>
+                        <select id="profileLocation" class="form-control">
+                            <option value="الجزائر">الجزائر</option>
+                            <option value="وهران">وهران</option>
+                            <option value="قسنطينة">قسنطينة</option>
+                            <option value="عنابة">عنابة</option>
+                            <option value="بليدة">بليدة</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="profileBio">نبذة عني</label>
+                        <textarea id="profileBio" class="form-control"></textarea>
+                    </div>
+                    <button class="btn" id="saveProfileBtn" style="width: 100%;">حفظ التغييرات</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>بناء</h3>
+                    <p>منصة إلكترونية تربط بين مقدمي خدمات البناء والترميم والعملاء الذين يحتاجون هذه الخدمات.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>روابط سريعة</h3>
+                    <ul class="footer-links">
+                        <li><a href="#home">الرئيسية</a></li>
+                        <li><a href="#services">الخدمات</a></li>
+                        <li><a href="#how-it-works">كيفية العمل</a></li>
+                        <li><a href="#projects">المشاريع</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>خدماتنا</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">البناء والتشييد</a></li>
+                        <li><a href="#">الترميم والتجديد</a></li>
+                        <li><a href="#">السباكة والكهرباء</a></li>
+                        <li><a href="#">الدهان والديكور</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>اتصل بنا</h3>
+                    <ul class="footer-links">
+                        <li>الهاتف: 0664983417</li>
+                        <li>البريد الإلكتروني: hahbab233@benaa.dz</li>
+                        <li>العنوان:  تيارت </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>© 2026  HandBuild. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+
+    <div class="modal" id="loginModal">
+        <div class="modal-content">
+            <span class="close-modal" id="closeLoginModal">&times;</span>
+            <h2 class="form-title">تسجيل الدخول</h2>
+            <form id="loginForm">
+                <div class="form-group">
+                    <label for="loginEmail">البريد الإلكتروني</label>
+                    <input type="email" id="loginEmail" class="form-control" required>
+                </div>
+                <div class="form-group">
+                    <label for="loginPassword">كلمة المرور</label>
+                    <input type="password" id="loginPassword" class="form-control" required>
+                </div>
+                <button type="submit" class="btn" style="width: 100%;">تسجيل الدخول</button>
+                <div class="form-footer">
+                    <p>ليس لديك حساب؟ <a href="#" id="showRegisterFromLogin">سجل الآن</a></p>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <div class="modal" id="registerModal">
+        <div class="modal-content">
+            <span class="close-modal" id="closeRegisterModal">&times;</span>
+            <h2 class="form-title">إنشاء حساب جديد</h2>
+            <form id="registerForm">
+                <div class="form-group">
+                    <label for="registerName">الاسم الكامل</label>
+                    <input type="text" id="registerName" class="form-control" required>
+                </div>
+                <div class="form-group">
+                    <label for="registerEmail">البريد الإلكتروني</label>
+                    <input type="email" id="registerEmail" class="form-control" required>
+                </div>
+                <div class="form-group">
+                    <label for="registerPassword">كلمة المرور</label>
+                    <input type="password" id="registerPassword" class="form-control" required>
+                </div>
+                <div class="form-group">
+                    <label for="registerType">نوع الحساب</label>
+                    <select id="registerType" class="form-control" required>
+                        <option value="">اختر نوع الحساب</option>
+                        <option value="client">عميل</option>
+                        <option value="provider">مقدم خدمة</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn" style="width: 100%;">إنشاء حساب</button>
+                <div class="form-footer">
+                    <p>لديك حساب بالفعل؟ <a href="#" id="showLoginFromRegister">سجل الدخول</a></p>
+                </div>
+            </form>
+        </div>
+    </div>
+
+
+    <div class="modal" id="addProjectModal">
+        <div class="modal-content">
+            <span class="close-modal" id="closeAddProjectModal">&times;</span>
+            <h2 class="form-title">إضافة مشروع جديد</h2>
+            <form id="addProjectForm">
+                <div class="form-group">
+                    <label for="projectTitle">عنوان المشروع</label>
+                    <input type="text" id="projectTitle" class="form-control" required>
+                </div>
+                <div class="form-group">
+                    <label for="projectDescription">وصف المشروع</label>
+                    <textarea id="projectDescription" class="form-control" required></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="projectCategory">تصنيف المشروع</label>
+                    <select id="projectCategory" class="form-control" required>
+                        <option value="">اختر التصنيف</option>
+                        <option value="بناء وتشييد">بناء وتشييد</option>
+                        <option value="ترميم وتجديد">ترميم وتجديد</option>
+                        <option value="سباكة وكهرباء">سباكة وكهرباء</option>
+                        <option value="دهان وديكور">دهان وديكور</option>
+                        <option value="بلاط وسيراميك">بلاط وسيراميك</option>
+                        <option value="صيانة منزلية">صيانة منزلية</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="projectBudget">الميزانية (دينار جزائري)</label>
+                    <input type="number" id="projectBudget" class="form-control" required>
+                </div>
+                <div class="form-group">
+                    <label for="projectLocation">الولاية</label>
+                    <select id="projectLocation" class="form-control" required>
+                        <option value="">اختر الولاية</option>
+     <option value="أدرار">أدرار</option>
+<option value="الشلف">الشلف</option>
+<option value="الأغواط">الأغواط</option>
+<option value="أم البواقي">أم البواقي</option>
+<option value="باتنة">باتنة</option>
+<option value="بجاية">بجاية</option>
+<option value="بسكرة">بسكرة</option>
+<option value="بشار">بشار</option>
+<option value="البليدة">البليدة</option>
+<option value="البويرة">البويرة</option>
+<option value="تمنراست">تمنراست</option>
+<option value="تبسة">تبسة</option>
+<option value="تلمسان">تلمسان</option>
+<option value="تيارت">تيارت</option>
+<option value="تيزي وزو">تيزي وزو</option>
+<option value="الجزائر">الجزائر</option>
+<option value="الجلفة">الجلفة</option>
+<option value="جيجل">جيجل</option>
+<option value="سطيف">سطيف</option>
+<option value="سعيدة">سعيدة</option>
+<option value="سكيكدة">سكيكدة</option>
+<option value="سيدي بلعباس">سيدي بلعباس</option>
+<option value="عنابة">عنابة</option>
+<option value="قالمة">قالمة</option>
+<option value="قسنطينة">قسنطينة</option>
+<option value="المدية">المدية</option>
+<option value="مستغانم">مستغانم</option>
+<option value="المسيلة">المسيلة</option>
+<option value="معسكر">معسكر</option>
+<option value="ورقلة">ورقلة</option>
+<option value="وهران">وهران</option>
+<option value="البيض">البيض</option>
+<option value="إليزي">إليزي</option>
+<option value="برج بوعريريج">برج بوعريريج</option>
+<option value="بومرداس">بومرداس</option>
+<option value="الطارف">الطارف</option>
+<option value="تيسمسيلت">تيسمسيلت</option>
+<option value="الوادي">الوادي</option>
+<option value="خنشلة">خنشلة</option>
+<option value="سوق أهراس">سوق أهراس</option>
+<option value="تيبازة">تيبازة</option>
+<option value="ميلة">ميلة</option>
+<option value="عين الدفلى">عين الدفلى</option>
+<option value="النعامة">النعامة</option>
+<option value="عين تموشنت">عين تموشنت</option>
+<option value="غرداية">غرداية</option>
+<option value="غليزان">غليزان</option>
+
+<!-- الولايات الجديدة -->
+<option value="تيميمون">تيميمون</option>
+<option value="برج باجي مختار">برج باجي مختار</option>
+<option value="أولاد جلال">أولاد جلال</option>
+<option value="بني عباس">بني عباس</option>
+<option value="إن صالح">إن صالح</option>
+<option value="إن قزام">إن قزام</option>
+<option value="توقرت">توقرت</option>
+<option value="جانت">جانت</option>
+<option value="المغير">المغير</option>
+<option value="المنيعة">المنيعة</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="projectDuration">المدة المتوقعة (أيام)</label>
+                    <input type="number" id="projectDuration" class="form-control" required>
+                </div>
+                <div class="form-group">
+                    <label for="projectImage">صورة المشروع (اختياري)</label>
+                    <input type="file" id="projectImage" class="form-control" accept="image/*">
+                    <small class="form-text">يمكنك إضافة صورة توضيحية للمشروع</small>
+                </div>
+                <button type="submit" class="btn" style="width: 100%;">إضافة المشروع</button>
+            </form>
+        </div>
+    </div>
+
+
+    <div class="modal" id="editProjectModal">
+        <div class="modal-content">
+            <span class="close-modal" id="closeEditProjectModal">&times;</span>
+            <h2 class="form-title">تعديل المشروع</h2>
+            <form id="editProjectForm">
+                <input type="hidden" id="editProjectId">
+                <div class="form-group">
+                    <label for="editProjectTitle">عنوان المشروع</label>
+                    <input type="text" id="editProjectTitle" class="form-control" required>
+                </div>
+                <div class="form-group">
+                    <label for="editProjectDescription">وصف المشروع</label>
+                    <textarea id="editProjectDescription" class="form-control" required></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="editProjectCategory">تصنيف المشروع</label>
+                    <select id="editProjectCategory" class="form-control" required>
+                        <option value="">اختر التصنيف</option>
+                        <option value="بناء وتشييد">بناء وتشييد</option>
+                        <option value="ترميم وتجديد">ترميم وتجديد</option>
+                        <option value="سباكة وكهرباء">سباكة وكهرباء</option>
+                        <option value="دهان وديكور">دهان وديكور</option>
+                        <option value="بلاط وسيراميك">بلاط وسيراميك</option>
+                        <option value="صيانة منزلية">صيانة منزلية</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="editProjectBudget">الميزانية (دينار جزائري)</label>
+                    <input type="number" id="editProjectBudget" class="form-control" required>
+                </div>
+                <div class="form-group">
+                    <label for="editProjectLocation">الولاية</label>
+                    <select id="editProjectLocation" class="form-control" required>
+                        <option value="">اختر الولاية</option>
+ <option value="أدرار">أدرار</option>
+<option value="الشلف">الشلف</option>
+<option value="الأغواط">الأغواط</option>
+<option value="أم البواقي">أم البواقي</option>
+<option value="باتنة">باتنة</option>
+<option value="بجاية">بجاية</option>
+<option value="بسكرة">بسكرة</option>
+<option value="بشار">بشار</option>
+<option value="البليدة">البليدة</option>
+<option value="البويرة">البويرة</option>
+<option value="تمنراست">تمنراست</option>
+<option value="تبسة">تبسة</option>
+<option value="تلمسان">تلمسان</option>
+<option value="تيارت">تيارت</option>
+<option value="تيزي وزو">تيزي وزو</option>
+<option value="الجزائر">الجزائر</option>
+<option value="الجلفة">الجلفة</option>
+<option value="جيجل">جيجل</option>
+<option value="سطيف">سطيف</option>
+<option value="سعيدة">سعيدة</option>
+<option value="سكيكدة">سكيكدة</option>
+<option value="سيدي بلعباس">سيدي بلعباس</option>
+<option value="عنابة">عنابة</option>
+<option value="قالمة">قالمة</option>
+<option value="قسنطينة">قسنطينة</option>
+<option value="المدية">المدية</option>
+<option value="مستغانم">مستغانم</option>
+<option value="المسيلة">المسيلة</option>
+<option value="معسكر">معسكر</option>
+<option value="ورقلة">ورقلة</option>
+<option value="وهران">وهران</option>
+<option value="البيض">البيض</option>
+<option value="إليزي">إليزي</option>
+<option value="برج بوعريريج">برج بوعريريج</option>
+<option value="بومرداس">بومرداس</option>
+<option value="الطارف">الطارف</option>
+<option value="تيسمسيلت">تيسمسيلت</option>
+<option value="الوادي">الوادي</option>
+<option value="خنشلة">خنشلة</option>
+<option value="سوق أهراس">سوق أهراس</option>
+<option value="تيبازة">تيبازة</option>
+<option value="ميلة">ميلة</option>
+<option value="عين الدفلى">عين الدفلى</option>
+<option value="النعامة">النعامة</option>
+<option value="عين تموشنت">عين تموشنت</option>
+<option value="غرداية">غرداية</option>
+<option value="غليزان">غليزان</option>
+
+<!-- الولايات الجديدة -->
+<option value="تيميمون">تيميمون</option>
+<option value="برج باجي مختار">برج باجي مختار</option>
+<option value="أولاد جلال">أولاد جلال</option>
+<option value="بني عباس">بني عباس</option>
+<option value="إن صالح">إن صالح</option>
+<option value="إن قزام">إن قزام</option>
+<option value="توقرت">توقرت</option>
+<option value="جانت">جانت</option>
+<option value="المغير">المغير</option>
+<option value="المنيعة">المنيعة</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="editProjectDuration">المدة المتوقعة (أيام)</label>
+                    <input type="number" id="editProjectDuration" class="form-control" required>
+                </div>
+                <div class="form-group">
+                    <label for="editProjectImage">تغيير صورة المشروع (اختياري)</label>
+                    <input type="file" id="editProjectImage" class="form-control" accept="image/*">
+                    <small class="form-text">اترك فارغاً للاحتفاظ بالصورة الحالية</small>
+                    <div id="currentImagePreview" style="margin-top: 10px;"></div>
+                </div>
+                <button type="submit" class="btn" style="width: 100%;">حفظ التغييرات</button>
+            </form>
+        </div>
+    </div>
+
+
+    <div class="modal" id="requestServiceModal">
+        <div class="modal-content">
+            <span class="close-modal" id="closeRequestServiceModal">&times;</span>
+            <h2 class="form-title">طلب خدمة</h2>
+            <form id="requestServiceForm">
+                <input type="hidden" id="requestProjectId">
+                <div class="form-group">
+                    <label for="requestMessage">رسالة الطلب</label>
+                    <textarea id="requestMessage" class="form-control" required placeholder="أخبر مقدم الخدمة بمتطلباتك ومواصفات المشروع..."></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="requestBudget">ميزانيتك المقترحة (دينار جزائري)</label>
+                    <input type="number" id="requestBudget" class="form-control" required>
+                </div>
+                <div class="form-group">
+                    <label for="requestTimeline">الجدول الزمني المقترح (أيام)</label>
+                    <input type="number" id="requestTimeline" class="form-control" required>
+                </div>
+                <button type="submit" class="btn" style="width: 100%;">إرسال الطلب</button>
+            </form>
+        </div>
+    </div>
+
+
+    <div class="modal" id="confirmDeleteModal">
+        <div class="modal-content">
+            <span class="close-modal" id="closeConfirmDeleteModal">&times;</span>
+            <h2 class="form-title">تأكيد الحذف</h2>
+            <div style="text-align: center; padding: 20px;">
+                <i class="fas fa-exclamation-triangle" style="font-size: 3rem; color: var(--error-color); margin-bottom: 20px;"></i>
+                <p style="font-size: 1.2rem; margin-bottom: 30px;">هل أنت متأكد من حذف هذا المشروع؟</p>
+                <p style="color: #666; margin-bottom: 30px;">لا يمكن التراجع عن هذا الإجراء</p>
+                <div style="display: flex; gap: 15px; justify-content: center;">
+                    <button class="btn btn-error" id="confirmDeleteBtn">نعم، احذف</button>
+                    <button class="btn btn-secondary" id="cancelDeleteBtn">إلغاء</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <div id="messageContainer"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
